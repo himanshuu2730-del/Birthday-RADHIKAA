@@ -1,0 +1,7 @@
+{
+  "name": "Copy of  Ethereal Birthday ",
+  "description": "An immersive, interactive birthday greeting website featuring a 3D heart-filled aurora background, bento grid layouts, and a guided emotional journey with a grand confetti finale.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
